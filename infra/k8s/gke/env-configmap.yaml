@@ -1,0 +1,22 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-48f5db49d24b4ea6bc795177ae73486f-deployment-ca652946-a790-486a-b423-73b370e48fb7
+  namespace: apps-release
+data:
+    AUTH_P_EXISTING_DB: "True"
+    AUTH_P_TABLE_NAME: "users"
+    AUTH_P_TABLE_OPTION: ""
+    AUTH_P_IDENTITY_KEY: "email"
+    AUTH_P_PASSWORD_KEY: "password"
+    AUTH_P_ENCRYPTION: "HS256"
+    AUTH_P_SECRET_KEY: "dfkjhdgkjhflkjhdflsdkjhgkfjx,gk"
+    AUTH_P_TOKEN_EXPIRY: "0"
+    AUTH_P_ENABLED_METHODS: "PASS,OTP_EMAIL_SMTP,MAGIC_EMAIL_SMTP"
+    CFG_EMAIL_OPTION: "custom"
+    CFG_EMAIL_PROVIDER: "smtp"
+    CFG_EMAIL_SMTP_SERVER: "key_bb896b5e8e464a0686a98df56b6281a3"
+    CFG_EMAIL_SMTP_PORT: "key_4354e0b942cf403899e22b26442fd6d1"
+    CFG_EMAIL_SMTP_EMAIL: "key_7f6c28ff3cf242de958da17d63921aae"
+    CFG_EMAIL_SMTP_PASS: "key_612378c7be1e43cd9a35f348ed39c78e"
+    CFG_EMAIL_SMTP_FROM: "abhigyan.pal@backstract.io"
